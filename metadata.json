@@ -1,0 +1,7 @@
+{
+  "name": "Nirankari Tiles - Premium Building Materials",
+  "description": "Jaipur's largest premium collection of Tiles, Sanitary Ware, and Granite. Experience luxury building materials with modern designs and durable finishes.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
